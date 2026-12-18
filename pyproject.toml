@@ -36,7 +36,7 @@ dependencies = [
     "psd-tools>=1.15.0.post1",
     "psycopg2-binary>=2.9.11",
     "pycryptodome==3.23.*",
-    "pyjwt==2.10.*",
+    "pyjwt>=2.10,<2.16",
     "pylibmc>=1.6.3",
     "pymysql==1.1.*",
     "pyopenssl==25.0.*",
